@@ -1,41 +1,38 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Hey,%20I'm%20Priya%20👋&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=BCA%20%40%20TU%20Nepal%20%7C%20React%20Dev%20%7C%20Full-Stack%20%7C%20AI%20%2F%20RAG%20Explorer&descAlignY=58&descSize=16&animation=fadeIn" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0010,50:6d0f3e,100:c2185b&height=200&section=header&text=hey,%20i'm%20priya&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=react%20dev%20%7C%20ai%2Frag%20curious%20%7C%20full-stack%20in%20progress&descAlignY=58&descSize=16&animation=fadeIn" />
 </div>
+<div align="center">
+npm install motivation --save-dev ⏳
+</div>
+---
+
+## who am i?
+
+okay so - i'm Priya. final year BCA student at TU and i genuinely did not plan to be a developer. it just felt like something i *had* to learn, and then somewhere between debugging Java errors at midnight and accidentally building an AI therapist, i kind of fell in love with it.
+
+right now i'm deep into React, slowly figuring out full-stack, and going down the AI/RAG rabbit hole (send help 🕳️).
+
+when i'm not staring at a screen, i'm reading novels, watching movies, thinking about philosophy more than necessary, or talking - a lot. i'm a yapper, i own it. 
+
+what i actually want? to work somewhere that challenges me, keeps me learning, and lets me build things that matter. that's it. no 5 year plan, just momentum. 🚀
+
+---
+
+## 🔥 what i'm up to
+
+- ⚛️ building UIs with **React** — component by component, bug by bug
+- 🌐 learning **full-stack** — because just frontend felt too easy (it was not)
+- 🤖 exploring **AI/RAG** — LLMs, vector DBs, LangChain, the whole rabbit hole
+- 📚 reading a novel AND having an existential crisis simultaneously
+- 🎓 somehow also surviving **8th semester**
+
+---
+
+## 🛠️ tech stack
 
 <div align="center">
 
-### `npm install motivation --save-dev` ⏳
-
-</div>
-
----
-
-## 👩‍💻 Who am I?
-
-Final year BCA student at Tribhuvan University, Kathmandu 🇳🇵 — currently in my *"okay let's actually build things"* era.
-
-I spend most of my time writing React components, breaking stuff in localhost, and slowly figuring out how AI/RAG systems work. Started my coding journey with Java (and survived), now I'm exploring full-stack development and diving deep into AI-powered apps.
-
-Not a senior dev yet — but I ship, I learn, and I don't give up easily. 🚀
-
----
-
-## 🔥 What I'm up to
-
-- ⚛️ Building UIs with **React** — clean, fast, component-driven
-- 🌐 Learning **full-stack** — connecting frontends to real backends
-- 🤖 Exploring **AI/RAG** — LLMs, vector databases, LangChain
-- 🎓 Surviving **8th semester** while doing all of the above
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Frontend**
+**frontend**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -43,21 +40,21 @@ Not a senior dev yet — but I ship, I learn, and I don't give up easily. 🚀
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-**Backend & DB**
+**backend & db**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 
-**AI / ML Stack**
+**ai / ml**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=chainlink&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
-**Languages & Tools**
+**tools & languages**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -68,7 +65,7 @@ Not a senior dev yet — but I ship, I learn, and I don't give up easily. 🚀
 
 ---
 
-## 📊 GitHub Stats
+## 📊 github stats
 
 <div align="center">
 
@@ -85,7 +82,7 @@ Not a senior dev yet — but I ship, I learn, and I don't give up easily. 🚀
 
 ---
 
-## 🏆 GitHub Trophies
+## 🏆 github trophies
 
 <div align="center">
 
@@ -95,7 +92,7 @@ Not a senior dev yet — but I ship, I learn, and I don't give up easily. 🚀
 
 ---
 
-## 📈 Activity Graph
+## 📈 activity graph
 
 <div align="center">
 
@@ -105,40 +102,41 @@ Not a senior dev yet — but I ship, I learn, and I don't give up easily. 🚀
 
 ---
 
-## 🌱 Currently Exploring
+## 🌱 currently exploring
 
 ```
 ⚛️  React / Next.js   ██████████████░░  85%
 🔧  Node / Express    ████████████░░░░  72%
-📚 RAG Architecture   ████████████░░░░  70%
+📚  RAG Architecture  ████████████░░░░  70%
 🐍  Python / ML       ██████████░░░░░░  60%
 ☕  Java (my roots)   ████████████████  90%
 ```
 
 ---
 
-## 📌 Projects
+## 📌 projects
 
 ### 🔷 [Emotion Virtual Therapist](https://github.com/priyachuhan/emotion-virtual-therapist)
-> An AI-powered virtual therapist that detects emotions and responds with empathy. My 7th sem deep dive into Python, ML & AI — built with a social purpose. 💚
+> built this for 7th sem and honestly it changed how i think about tech. an AI that detects emotions and responds with empathy - started it to learn python & ML, ended up caring a lot about what it could do for people. 💚
 > `Python` `Machine Learning` `AI` `Emotion Detection`
 
 ### 🔷 [Netflix Clone](https://github.com/priyachuhan/netflix-clone)
-> Frontend clone of Netflix — where I practiced real-world UI layouts and JavaScript DOM skills.
+> classic frontend practice. made it to get comfortable with real-world UI layouts. it does not have all the shows unfortunately 😭
 > `JavaScript` `HTML` `CSS`
 
 ### 🔷 [Chess Game](https://github.com/priyachuhan/ChessGame)
-> Java-based Chess game — OOP principles, game logic and data structures all in one.
+> java project from the early days. OOP, game logic, data structures — the works. i was very proud of this once.
 > `Java` `OOP` `Data Structures`
+
+> 🚧 *more projects incoming — been building locally, committing soon* 👀
 
 ---
 
-## 📬 Let's Connect
+## 📬 let's connect
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priya-chauhan-918aa823a)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://yourportfolio.com)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:priyachuhan969@gmail.com)
 
 </div>
@@ -151,6 +149,6 @@ Not a senior dev yet — but I ship, I learn, and I don't give up easily. 🚀
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=priyachuhan&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
 
-*"Started with Java. Now building AI. The journey is the point."*
+*"started with java. now building ai. still figuring it out — and that's okay."*
 
 </div>
