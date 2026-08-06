@@ -10,23 +10,21 @@ npm install motivation --save-dev ⏳
 
 okay so - i'm Priya. final year BCA student at TU and i genuinely did not plan to be a developer. it just felt like something i *had* to learn, and then somewhere between debugging Java errors at midnight and accidentally building an AI therapist, i kind of fell in love with it.
 
-right now i'm deep into React, slowly figuring out full-stack, and going down the AI/RAG rabbit hole (send help 🕳️).
+right now i'm deep into React, slowly figuring out full-stack, and going down the AI/RAG rabbit hole (send help).
 
 when i'm not staring at a screen, i'm reading novels, watching movies, thinking about philosophy more than necessary, or talking - a lot. i'm a yapper, i own it. 
 
 what i actually want? to work somewhere that challenges me, keeps me learning, and lets me build things that matter. that's it. no 5 year plan, just momentum. 🚀
 
----
 
 ## 🔥 what i'm up to
 
-- ⚛️ building UIs with **React** — component by component, bug by bug
-- 🌐 learning **full-stack** — because just frontend felt too easy (it was not)
-- 🤖 exploring **AI/RAG** — LLMs, vector DBs, LangChain, the whole rabbit hole
-- 📚 reading a novel AND having an existential crisis simultaneously
-- 🎓 somehow also surviving **8th semester**
+-  building UIs with **React** — component by component, bug by bug
+-  learning **full-stack** — because just frontend felt too easy (it was not)
+-  exploring **AI/RAG** — LLMs, vector DBs, LangChain, the whole rabbit hole
+-  reading a novel AND having an existential crisis simultaneously
+-  somehow also surviving **8th semester**
 
----
 
 ## 🛠️ tech stack
 
@@ -65,7 +63,7 @@ what i actually want? to work somewhere that challenges me, keeps me learning, a
 
 ---
 
-## 📊 github stats
+##  github stats
 
 <div align="center">
 
@@ -82,7 +80,7 @@ what i actually want? to work somewhere that challenges me, keeps me learning, a
 
 ---
 
-## 🏆 github trophies
+##  github trophies
 
 <div align="center">
 
@@ -92,7 +90,7 @@ what i actually want? to work somewhere that challenges me, keeps me learning, a
 
 ---
 
-## 📈 activity graph
+##  activity graph
 
 <div align="center">
 
